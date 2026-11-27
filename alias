@@ -1,0 +1,30 @@
+[alias]
+	co = checkout
+	ci = commit
+	st = status
+	br = branch
+	unstage = reset HEAD --
+	last  = log -1 HEAD
+	logo  = log --oneline
+	logl  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short
+	loglt = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=format:'%Y-%m-%d %H:%M:%S'
+	logb  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --branches --graph
+	ll    = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short -20
+	llt   = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=format:'%Y-%m-%d %H:%M:%S' -20
+	llb   = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --branches --graph -20
+	loga  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --all --graph
+	lla   = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --all --graph -20
+	tags  = log --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short --no-walk --tags
+	file-history = log --stat --follow --pretty=format:\"%C(auto)%h %ad [%an] : %s%d\" --date=short
+	cpick = cherry-pick
+	dump = cat-file -p
+	type = cat-file -t
+	size = cat-file -s
+	d = difftool
+	dl = diff --name-only
+	dp = "!f() { commit=$1; shift; git d $commit^ $commit \"$@\"; }; f"
+	dlp = "!f() { commit=$1; shift; git diff --name-only $commit^ $commit \"$@\"; }; f"
+	ref = reflog --date=short --format='%C(auto)%h %<|(17)%gD %gs%d'
+	alias = ! git config --get-regexp ^alias\\. | sed -e s/^alias\\.// -e s/\\ /\\ =\\ /
+	ls = "!f() { git ls-tree --name-only @ \"$1\" | while read filename; do echo \"$(git log -1 --format=\"%ad\" -- $filename) $filename\"; done }; f"
+	showfull = show --pretty=fuller -s

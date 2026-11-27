@@ -1,0 +1,13 @@
+[core]
+	eol = lf
+	autocrlf = false
+[push]
+	default = simple
+[log]
+	date = iso
+[branch]
+	autosetuprebase = always
+[protocol "file"]
+	allow = always
+[pull]
+	rebase = true
