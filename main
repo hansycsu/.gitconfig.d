@@ -1,14 +1,14 @@
 # 團隊共用基礎設定
 [include]
-    path = ~/.gitconfig.d/common
-    path = ~/.gitconfig.d/alias
+    path = ~/.config/git/common
+    path = ~/.config/git/alias
 
 # 個人身份、簽章與工具設定
 [include]
-    path = ~/.gitconfig.d/user
-    path = ~/.gitconfig.d/security
-    path = ~/.gitconfig.d/tools
+    path = ~/.config/git/user
+    path = ~/.config/git/security
+    path = ~/.config/git/tools
 
 # 個人額外設定
 [include]
-    path = ~/.gitconfig.d/local
+    path = ~/.config/git/local
