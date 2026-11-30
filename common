@@ -2,7 +2,7 @@
 	eol = lf
 	autocrlf = false
 [push]
-	default = simple
+	default = upstream
 [log]
 	date = iso
 [branch]
