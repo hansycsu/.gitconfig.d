@@ -1,0 +1,10 @@
+[core]
+	editor = 'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin
+[diff]
+	tool = winmerge
+[difftool]
+	prompt = false
+[difftool "winmerge"]
+	path = C:/Program Files/WinMerge/WinMergeU.exe
+[merge]
+	tool = winmerge
