@@ -3,6 +3,10 @@
 	ci = commit
 	st = status
 	br = branch
+    sw = switch
+    rs = restore
+    swc = switch -c
+    rss = restore --staged
 	unstage = reset HEAD --
 	last  = log -1 HEAD
 	logo  = log --oneline
