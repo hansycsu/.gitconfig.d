@@ -11,3 +11,5 @@
 	allow = always
 [pull]
 	rebase = true
+[init]
+	defaultbranch = main
